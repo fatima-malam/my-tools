@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="أداة مجانية لإنشاء روابط عربية وإنجليزية نظيفة">
+  <title>مولّد الروابط | Slug Generator</title>
+  <link rel="stylesheet" href="../Slug Generator/style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<nav><a href="../../index.html">البداية</a></nav>
+  <main class="container">
+    <header class="page-header">
+      <h1>مولّد الروابط</h1>
+      <p>حوّل العناوين إلى روابط نظيفة بالعربية والإنجليزية</p>
+    </header>
+
+    <section class="tool">
+
+      <div class="field">
+        <label for="titleInput">العنوان</label>
+        <textarea
+          id="titleInput"
+          placeholder="اكتب العنوان هنا..."
+          rows="3"
+          dir="auto"
+          spellcheck="false"
+        ></textarea>
+      </div>
+
+      <div class="field">
+        <label for="separator">الفاصل بين الكلمات</label>
+        <select id="separator">
+          <option value="-">شرطة (-)</option>
+          <option value="_">شرطة سفلية (_)</option>
+        </select>
+      </div>
+
+      <div class="options">
+        <label class="option">
+          <input type="checkbox" id="lowercase" checked>
+          <span>تحويل الحروف الإنجليزية إلى صغيرة</span>
+        </label>
+
+        <label class="option">
+          <input type="checkbox" id="normalizeArabic">
+          <span>توحيد الحروف العربية (أ، إ، آ ← ا)</span>
+        </label>
+      </div>
+
+      <div class="result-section">
+        <div class="result-heading">
+          <label for="slugOutput">الرابط الناتج</label>
+          <span class="status" id="status"></span>
+        </div>
+
+        <div class="result-box">
+          <input
+            type="text"
+            id="slugOutput"
+            readonly
+            dir="auto"
+            placeholder="سيظهر الرابط هنا..."
+          >
+          <button id="copyButton" class="copy-button" type="button">
+            نسخ
+          </button>
+        </div>
+      </div>
+
+      <div class="encoded-section">
+        <div class="result-heading">
+          <label for="encodedOutput">الرابط بصيغة URL Encoding</label>
+          <button id="copyEncodedButton" class="text-button" type="button">
+            نسخ المشفّر
+          </button>
+        </div>
+
+        <input
+          type="text"
+          id="encodedOutput"
+          readonly
+          dir="ltr"
+          placeholder="Encoded URL..."
+        >
+      </div>
+
+      <div class="actions">
+        <button id="clearButton" class="clear-button" type="button">
+          مسح
+        </button>
+      </div>
+
+    </section>
+
+    <footer class="page-footer">
+      <p>مولّد الروابط العربية والإنجليزية</p>
+    </footer>
+  </main>
+
+</body>
+</html>

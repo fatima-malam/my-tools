@@ -1,0 +1,272 @@
+
+/* =========================
+   إعدادات عامة
+========================= */
+
+:root {
+  --accent: #69d6d6;
+  --accent-dark: #36b5b5;
+  --background: #f7f9fa;
+  --surface: #ffffff;
+  --text: #263238;
+  --muted: #78858c;
+  --border: #e1e7e9;
+  --radius: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px 16px;
+  font-family: Arial, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* =========================
+   الحاوية الرئيسية
+========================= */
+
+.container {
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.page-header h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+}
+
+.page-header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* =========================
+   صندوق الأداة
+========================= */
+
+.tool {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+.field {
+  margin-bottom: 22px;
+}
+
+.field label,
+.result-heading label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+textarea,
+select,
+.result-box input,
+.encoded-section input {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--surface);
+  color: var(--text);
+  padding: 12px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+textarea:focus,
+select:focus,
+input:focus {
+  border-color: var(--accent-dark);
+}
+
+select {
+  cursor: pointer;
+}
+
+/* =========================
+   الخيارات
+========================= */
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.option input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent-dark);
+  cursor: pointer;
+}
+
+/* =========================
+   النتائج
+========================= */
+
+.result-section,
+.encoded-section {
+  margin-bottom: 20px;
+}
+
+.result-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.result-heading label {
+  margin-bottom: 8px;
+}
+
+.result-box {
+  display: flex;
+  gap: 8px;
+}
+
+.result-box input {
+  min-width: 0;
+  background: #f5f8f8;
+  direction: auto;
+}
+
+.copy-button,
+.clear-button {
+  border: none;
+  border-radius: 7px;
+  padding: 10px 18px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.copy-button {
+  flex-shrink: 0;
+  background: var(--accent);
+  color: #163d3d;
+  font-weight: 600;
+}
+
+.copy-button:hover {
+  background: var(--accent-dark);
+  color: white;
+}
+
+.encoded-section input {
+  direction: ltr;
+  text-align: left;
+  background: #f5f8f8;
+  font-size: 12px;
+}
+
+.text-button {
+  border: none;
+  background: none;
+  color: var(--accent-dark);
+  cursor: pointer;
+  font-size: 12px;
+  padding: 0;
+}
+
+.text-button:hover {
+  text-decoration: underline;
+}
+
+.status {
+  color: #249b70;
+  font-size: 12px;
+}
+
+/* =========================
+   الأزرار
+========================= */
+
+.actions {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 8px;
+}
+
+.clear-button {
+  background: #edf1f2;
+  color: var(--text);
+}
+
+.clear-button:hover {
+  background: #dfe6e8;
+}
+
+/* =========================
+   التذييل
+========================= */
+
+.page-footer {
+  text-align: center;
+  margin-top: 24px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* =========================
+   الشاشات الصغيرة
+========================= */
+
+@media (max-width: 480px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .tool {
+    padding: 17px;
+  }
+
+  .page-header h1 {
+    font-size: 24px;
+  }
+
+  .result-box {
+    flex-wrap: wrap;
+  }
+
+  .copy-button {
+    width: 100%;
+  }
+}

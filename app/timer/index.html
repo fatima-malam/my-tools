@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="theme-color" content="#101820">
+		<link rel="stylesheet" href="style.css">
+		<title>مؤقتاتي</title>
+	</head>
+	<body>
+		<nav><a href="../../index.html">البداية</a></nav>
+		<div class="app-shell" id="app">
+			<aside class="sidebar" aria-label="قائمة المؤقتات">
+				<button class="sidebar-collapse-button" id="sidebarCollapseButton" type="button" aria-label="طي القائمة الجانبية" aria-expanded="true" title="طي القائمة"> ‹ </button>
+				<div class="sidebar-heading">
+					<h2>مؤقتاتي</h2>
+				</div>
+				<div class="sidebar-tabs" role="tablist" aria-label="أقسام القائمة">
+					<button class="sidebar-tab active" id="timersTab" type="button" role="tab" aria-selected="true">المؤقتات</button> <button class="sidebar-tab" id="archiveTab" type="button" role="tab" aria-selected="false">الأرشيف <span id="archiveCount">(0)</span></button>
+				</div>
+				<section class="timer-panel" id="timerPanel">
+					<button class="add-button" id="addTimer" type="button">
+					<svg viewBox="0 0 24 24" aria-hidden="true">
+						<path d="M12 5v14M5 12h14"/>
+					</svg>
+					إضافة مؤقت </button>
+					<div class="timer-panel-top">
+						<p class="section-label" style="margin:0">
+							قائمة المؤقتات <span class="count" id="timerCount">0 مؤقت</span>
+						</p>
+						<button class="hide-list-button" id="hideTimersButton" type="button">إخفاء القائمة</button>
+					</div>
+					<div class="timer-list" id="timerList"></div>
+				</section>
+				<div class="archive-list hidden" id="archiveList"></div>
+			</aside>
+			<main class="workspace">
+				<div class="topbar">
+					<div>
+						<h1>المؤقت التنازلي</h1>
+					</div>
+					<span class="view-badge" id="viewBadge"><span class="status-dot"></span><span>جاهز</span></span>
+				</div>
+				<section class="timer-view" id="timerView" aria-live="polite"></section>
+			</main>
+		</div>
+		<div class="toast" id="toast" role="status" aria-live="polite"></div>
+		<script src="../timer/script.js"></script>
+	</body>
+</html>
